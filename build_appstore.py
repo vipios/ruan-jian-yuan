@@ -28,6 +28,7 @@ SOURCES = [
     'https://l060122jun-dotcom.github.io/ipa-source/appstore.json',
     'https://wk.wkios.cn/appstore',
     'https://rjy.xiaiqiao.icu/appstore',
+    'https://raw.githubusercontent.com/vipios/ruan-jian-yuan/main/xbd-appstore.json',
     'https://yy.v9z.xyz/appstore',  # 小笨蛋源上游：远梦软件源，直链 alist.htl123.com
 ]
 
